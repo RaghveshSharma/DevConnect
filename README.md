@@ -8,7 +8,7 @@
    ```sql
    CREATE DATABASE "devConnect";
    ```
-3. Provide your local database password without committing credentials—either:
+3. Provide your local database password without committing credentials. Either:
    - Set environment variable `DB_PASSWORD` (and optionally `DB_URL`, `DB_USERNAME`), **or**
    - Create `src/main/resources/application-local.properties` (gitignored):
      ```properties
@@ -18,7 +18,7 @@
    ```powershell
    .\mvnw.cmd spring-boot:run
    ```
-   *(On startup, 5 starter skills—Java, Spring Boot, PostgreSQL, React, Docker—are seeded if the `skills` table is empty.)*
+   (On startup, 5 starter skills: Java, Spring Boot, PostgreSQL, React, Docker are seeded if the `skills` table is empty.)
 
 ## API Endpoints
 
@@ -60,4 +60,4 @@
 - Postman collection included in `DevConnect-Lab01.postman_collection.json`.
 
 ## Incomplete Work
-None — all required Developer and Project endpoints, DTOs, services, and JPA repository methods are implemented.
+None. All required Developer and Project endpoints, DTOs, services, and JPA repository methods are implemented.
